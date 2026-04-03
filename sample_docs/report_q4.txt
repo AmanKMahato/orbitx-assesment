@@ -1,0 +1,52 @@
+QUARTERLY PERFORMANCE REPORT
+Q4 2023 — Market Expansion Division
+
+Prepared by: Sarah Kim, VP of Strategy
+Date: 2024-01-05
+Report Type: Quarterly Business Review
+
+---
+
+EXECUTIVE SUMMARY
+
+The Market Expansion Division delivered strong results in Q4 2023, exceeding revenue
+targets by 18% and successfully launching in two new geographies. However, customer
+churn in the APAC region remains a concern that requires immediate strategic attention.
+
+---
+
+KEY FINDINGS
+
+1. Revenue Performance
+   - Total Q4 revenue: $4.7M (target: $4.0M, +18% over target)
+   - Year-over-year growth: 34%
+   - EMEA region contributed 52% of total revenue, up from 41% in Q3
+
+2. New Market Launches
+   - Successfully launched in Brazil and Poland in November 2023
+   - Brazil onboarded 120 enterprise customers in 6 weeks (best launch performance to date)
+   - Poland saw slower adoption (40 customers) due to regulatory delays
+
+3. Customer Retention
+   - Overall NPS score: 62 (up from 55 in Q3)
+   - APAC churn rate: 8.2% (vs. 3.1% global average) — flagged as critical issue
+   - Root cause analysis points to poor local-language support and timezone mismatch
+
+4. Product Feedback
+   - Top requested feature: offline mode (requested by 340 enterprise clients)
+   - Mobile app rated 4.1/5.0 on App Store (up from 3.8)
+   - API latency complaints increased 22% — infrastructure upgrade needed
+
+---
+
+RECOMMENDATIONS
+
+1. Allocate $500K to APAC customer success team expansion in Q1 2024.
+2. Prioritize offline mode feature in the H1 2024 product roadmap.
+3. Initiate infrastructure scaling project to address API latency by March 2024.
+4. Delay additional new market launches until APAC stabilization is achieved.
+
+---
+
+APPENDIX: Data Sources
+Internal CRM (Salesforce), Google Analytics, Customer NPS surveys (n=1,240)

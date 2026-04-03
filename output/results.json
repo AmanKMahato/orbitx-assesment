@@ -1,0 +1,59 @@
+{
+  "run_at": "2026-04-03T11:24:08.446294Z",
+  "stats": {
+    "total": 4,
+    "processed": 0,
+    "skipped": 0,
+    "failed": 4
+  },
+  "documents": [
+    {
+      "file": "contract_2024.txt",
+      "doc_type": null,
+      "extracted_fields": {},
+      "summary": null,
+      "confidence": null,
+      "validation_warnings": [],
+      "errors": [
+        "API error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
+      ],
+      "status": "failed"
+    },
+    {
+      "file": "invoice_jan.txt",
+      "doc_type": null,
+      "extracted_fields": {},
+      "summary": null,
+      "confidence": null,
+      "validation_warnings": [],
+      "errors": [
+        "API error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
+      ],
+      "status": "failed"
+    },
+    {
+      "file": "report_q4.txt",
+      "doc_type": null,
+      "extracted_fields": {},
+      "summary": null,
+      "confidence": null,
+      "validation_warnings": [],
+      "errors": [
+        "API error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
+      ],
+      "status": "failed"
+    },
+    {
+      "file": "requirements.txt",
+      "doc_type": null,
+      "extracted_fields": {},
+      "summary": null,
+      "confidence": null,
+      "validation_warnings": [],
+      "errors": [
+        "API error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/googl"
+      ],
+      "status": "failed"
+    }
+  ]
+}

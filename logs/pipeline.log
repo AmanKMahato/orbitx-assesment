@@ -1,0 +1,383 @@
+2026-04-03 16:19:27,747 [ERROR] Input directory does not exist: ./sample_docs
+2026-04-03 16:20:14,214 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:20:14,368 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:20:14,371 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:20:14,681 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:20:14,777 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:20:14,779 [INFO] 
+==================================================
+2026-04-03 16:20:14,779 [INFO] Pipeline complete in 0.56s
+2026-04-03 16:20:14,779 [INFO]   Processed : 0
+2026-04-03 16:20:14,780 [INFO]   Skipped   : 0
+2026-04-03 16:20:14,780 [INFO]   Failed    : 4
+2026-04-03 16:20:14,780 [INFO]   Total     : 4
+2026-04-03 16:20:14,780 [INFO] ==================================================
+
+2026-04-03 16:20:14,782 [INFO] Output written to: ./output/results.json
+2026-04-03 16:39:33,941 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:39:34,070 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:39:34,070 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:39:34,384 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:39:34,391 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:39:34,393 [INFO] 
+==================================================
+2026-04-03 16:39:34,393 [INFO] Pipeline complete in 0.45s
+2026-04-03 16:39:34,393 [INFO]   Processed : 0
+2026-04-03 16:39:34,394 [INFO]   Skipped   : 0
+2026-04-03 16:39:34,394 [INFO]   Failed    : 4
+2026-04-03 16:39:34,394 [INFO]   Total     : 4
+2026-04-03 16:39:34,394 [INFO] ==================================================
+
+2026-04-03 16:40:13,328 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:40:13,445 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:40:13,448 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:40:13,776 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:40:13,791 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:40:13,792 [INFO] 
+==================================================
+2026-04-03 16:40:13,793 [INFO] Pipeline complete in 0.46s
+2026-04-03 16:40:13,793 [INFO]   Processed : 0
+2026-04-03 16:40:13,793 [INFO]   Skipped   : 0
+2026-04-03 16:40:13,793 [INFO]   Failed    : 4
+2026-04-03 16:40:13,793 [INFO]   Total     : 4
+2026-04-03 16:40:13,793 [INFO] ==================================================
+
+2026-04-03 16:41:20,807 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:41:20,925 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:41:20,929 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:41:20,935 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:41:21,255 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:41:21,256 [INFO] 
+==================================================
+2026-04-03 16:41:21,257 [INFO] Pipeline complete in 0.45s
+2026-04-03 16:41:21,257 [INFO]   Processed : 0
+2026-04-03 16:41:21,257 [INFO]   Skipped   : 0
+2026-04-03 16:41:21,257 [INFO]   Failed    : 4
+2026-04-03 16:41:21,257 [INFO]   Total     : 4
+2026-04-03 16:41:21,257 [INFO] ==================================================
+
+2026-04-03 16:41:21,258 [INFO] Output written to: ./output/results.json
+2026-04-03 16:45:19,034 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:45:19,161 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:45:19,162 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:45:19,163 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:45:19,165 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:45:19,166 [INFO] 
+==================================================
+2026-04-03 16:45:19,166 [INFO] Pipeline complete in 0.13s
+2026-04-03 16:45:19,166 [INFO]   Processed : 0
+2026-04-03 16:45:19,167 [INFO]   Skipped   : 0
+2026-04-03 16:45:19,167 [INFO]   Failed    : 4
+2026-04-03 16:45:19,167 [INFO]   Total     : 4
+2026-04-03 16:45:19,167 [INFO] ==================================================
+
+2026-04-03 16:49:45,227 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:49:45,344 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:49:45,345 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:49:45,349 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:49:45,355 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:49:45,356 [INFO] 
+==================================================
+2026-04-03 16:49:45,356 [INFO] Pipeline complete in 0.13s
+2026-04-03 16:49:45,357 [INFO]   Processed : 0
+2026-04-03 16:49:45,357 [INFO]   Skipped   : 0
+2026-04-03 16:49:45,357 [INFO]   Failed    : 4
+2026-04-03 16:49:45,357 [INFO]   Total     : 4
+2026-04-03 16:49:45,357 [INFO] ==================================================
+
+2026-04-03 16:50:01,084 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:50:01,211 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:50:01,537 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:50:01,546 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:50:01,576 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:50:01,577 [INFO] 
+==================================================
+2026-04-03 16:50:01,577 [INFO] Pipeline complete in 0.49s
+2026-04-03 16:50:01,577 [INFO]   Processed : 0
+2026-04-03 16:50:01,577 [INFO]   Skipped   : 0
+2026-04-03 16:50:01,578 [INFO]   Failed    : 4
+2026-04-03 16:50:01,578 [INFO]   Total     : 4
+2026-04-03 16:50:01,578 [INFO] ==================================================
+
+2026-04-03 16:50:01,579 [INFO] Output written to: ./output/results.json
+2026-04-03 16:53:53,810 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:53:53,930 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:53:53,935 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:53:53,937 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:53:54,268 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:53:54,269 [INFO] 
+==================================================
+2026-04-03 16:53:54,269 [INFO] Pipeline complete in 0.46s
+2026-04-03 16:53:54,269 [INFO]   Processed : 0
+2026-04-03 16:53:54,269 [INFO]   Skipped   : 0
+2026-04-03 16:53:54,270 [INFO]   Failed    : 4
+2026-04-03 16:53:54,270 [INFO]   Total     : 4
+2026-04-03 16:53:54,270 [INFO] ==================================================
+
+2026-04-03 16:54:07,979 [INFO] Found 4 file(s) in ./sample_docs
+2026-04-03 16:54:08,094 [ERROR] LLM call error on requirements.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:54:08,100 [ERROR] LLM call error on report_q4.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:54:08,115 [ERROR] LLM call error on contract_2024.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:54:08,442 [ERROR] LLM call error on invoice_jan.txt: API error 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/googl
+2026-04-03 16:54:08,444 [INFO] 
+==================================================
+2026-04-03 16:54:08,444 [INFO] Pipeline complete in 0.46s
+2026-04-03 16:54:08,444 [INFO]   Processed : 0
+2026-04-03 16:54:08,445 [INFO]   Skipped   : 0
+2026-04-03 16:54:08,445 [INFO]   Failed    : 4
+2026-04-03 16:54:08,445 [INFO]   Total     : 4
+2026-04-03 16:54:08,445 [INFO] ==================================================
+
+2026-04-03 16:54:08,447 [INFO] Output written to: ./output/results.json

@@ -1,0 +1,41 @@
+INVOICE
+
+Invoice Number: INV-2024-0042
+Date: 2024-01-10
+Due Date: 2024-02-10
+
+FROM:
+Acme Technologies Ltd.
+12 Innovation Drive
+San Francisco, CA 94103
+Tax ID: 94-1234567
+
+TO:
+GlobalRetail Corp.
+500 Commerce Blvd
+New York, NY 10001
+
+---
+
+LINE ITEMS:
+
+1. Cloud Infrastructure Services (Jan 2024)
+   Quantity: 1  |  Unit Price: $3,200.00  |  Total: $3,200.00
+
+2. DevOps Consulting (20 hrs @ $100/hr)
+   Quantity: 20  |  Unit Price: $100.00  |  Total: $2,000.00
+
+3. Security Audit Report
+   Quantity: 1  |  Unit Price: $800.00  |  Total: $800.00
+
+---
+
+Subtotal:   $6,000.00
+Tax (10%):  $600.00
+TOTAL DUE:  $6,600.00
+
+Currency: USD
+Payment Terms: Net 30
+
+Notes: Please include invoice number INV-2024-0042 in your payment reference.
+Wire transfer or ACH accepted. Late payments subject to 1.5% monthly interest.
